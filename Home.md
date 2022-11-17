@@ -18,7 +18,7 @@ It requires a **GPS sensor**.
 
 ## Installation and configuration
 
-For installation please check the [wiki](https://github.com/yaapu/HorusMappingWidget/wiki)
+For installation please check the [wiki](https://github.com/yaapu/EthosMappingWidget/wiki/Installation)
 
 For configuration open the widget settings
 
