@@ -1,6 +1,6 @@
 ## Expose telemetry as Ethos sources
 
-The Widget can expose telemetry as LUA Sources, check the docs [here](### Exposing-calculated-telemetry-as-sources-on-Ethos)
+The Widget can expose telemetry as LUA Sources, check the docs [here](https://github.com/yaapu/EthosMappingWidget/wiki/Installation#exposing-calculated-telemetry-as-sources-on-ethos)
 
 # Installation steps
 
