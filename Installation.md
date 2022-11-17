@@ -1,6 +1,6 @@
 ## Expose telemetry as Ethos sources
 
-The Widget can expose telemetry as LUA Sources, check the docs [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/Ethos:-exporting-ArduPilot-sensors-as-LUA-Sources)
+The Widget can expose telemetry as LUA Sources, check the docs [here](### Exposing-calculated-telemetry-as-sources-on-Ethos)
 
 # Installation steps
 
@@ -49,8 +49,8 @@ Activate the widget context menu by touching the screen or by pressing the wheel
 
 ### Exposing calculated telemetry as sources on Ethos
 
-please follow this [procedure](https://github.com/yaapu/FrskyTelemetryScript/wiki/Ethos:-exporting-ArduPilot-sensors-as-LUA-Sources)
+The calculated telemetry values such as speed, home distance and heading can be used as Sources on Ethos by enabling them from the "edit model" menu
 
-
+![image](https://user-images.githubusercontent.com/30294218/202527418-29d41d48-8099-486a-8dea-b382b845b494.png)
 
 
