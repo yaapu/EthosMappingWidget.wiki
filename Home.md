@@ -4,6 +4,8 @@ Offline GPS Mapping Widget for the FRSky Ethos operating system.
 
 ![image](https://user-images.githubusercontent.com/30294218/202525552-b63e6d27-d684-4450-845f-e112e050d81c.png)
 
+![image](https://user-images.githubusercontent.com/30294218/202532201-8dd5f078-0c6a-4121-a58e-00b0f00bf4a6.png)
+
 ![image](https://user-images.githubusercontent.com/30294218/202531857-bc1ac85a-f6e1-487c-a622-0115675b309d.png)
 
 
