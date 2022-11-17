@@ -4,7 +4,8 @@ The Widget can expose telemetry as LUA Sources, check the docs [here](https://gi
 
 # Installation steps
 
-Download the [latest zip file]() and follow the steps below:
+Download the [latest zip file](https://github.com/yaapu/EthosMappingWidget/archive/refs/heads/main.zip) and follow the steps below.
+
 Copy the contents of the [/ALL/SD](https://github.com/yaapu/EthosMappingWidget/tree/main/ALL/SD) folder to the root of your radio SD Card.
 
 Next copy the radio specific files to your SD card:
