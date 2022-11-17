@@ -1,22 +1,10 @@
-## requires widget version 2.0.0, for versions up to 1.9.6 please check [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-configure-the-Mapping-Widget-for-versions-up-to-1.9.6)
-
-![image](https://user-images.githubusercontent.com/30294218/201855447-308d0cb4-e65b-4e58-b984-70516eaa2d48.png)
-
-**Note: tiles downloading and resizing is much simpler now please follow the wiki instructions**
-
-[video setup instructions courtesy of Built from Home](http://bit.ly/39n7R3C)
-
 ### Introduction to the Mapping Widget
 
 The following procedure explains how to download the required "offline" map tiles used by the Yaapu Mapping feature.
 
 For each flying site the pilot will have to download the mapping tiles required to "cover" the area that the widget will display.
 
-Up to 3 zoom levels are supported (max zoom level is -2)
-
 A typical setup would use zoom levels **-2, -1, 0**.
-
-To switch between levels a radio channel must be assigned to the zoom toggle function from the yaapu configuration menu.
 
 The basic steps are:
 - download tiles for the area at the required zoom level
@@ -55,25 +43,21 @@ The GMapCatcher [User Wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/
 
 ![image](https://user-images.githubusercontent.com/30294218/66034442-8926d280-e509-11e9-946c-79ba9f9ee7fd.png)
 
-- go to the download folder `"%UserProfile%/.GMapCatcher/100x100/sat_tiles/*"` and copy the required zoom level folders ( in this example 0,-1 and -2) to your sd card `/IMAGES/yaapu/maps/sat_tiles.`
+- go to the download folder `"%UserProfile%/.GMapCatcher/100x100/sat_tiles/*"` and copy the required zoom level folders ( in this example 0,-1 and -2) to your sd card `/bitmaps/yaapu/maps/sat_tiles.`
 
 **Note** if you selected the option 'Use different folder per map service' in the mapping provider [settings page](https://github.com/heldersepu/GMapCatcher/blob/wiki/User_Guide.md#change-theme) folder structure is slightly different.
 
 Example **without** the 'Use different folder per map service' option checked:
 
-- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/-2/*` to `/IMAGES/yaapu/maps/sat_tiles/-2/*`
-- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/-1/*` to `/IMAGES/yaapu/maps/sat_tiles/-1/*`
-- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/0/*` to `/IMAGES/yaapu/maps/sat_tiles/0/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/-2/*` to `/bitmaps/yaapu/maps/sat_tiles/-2/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/-1/*` to `/bitmaps/yaapu/maps/sat_tiles/-1/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/0/*` to `/bitmaps/yaapu/maps/sat_tiles/0/*`
 
 Example **with** the 'Use different folder per map service' option checked:
 
-- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/-2/*` to `/IMAGES/yaapu/maps/sat_tiles/-2/*`
-- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/-1/*` to `/IMAGES/yaapu/maps/sat_tiles/-1/*`
-- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/0/*` to `/IMAGES/yaapu/maps/sat_tiles/0/*`
-
-folder structure should be something like
-
-![image](https://user-images.githubusercontent.com/30294218/201855252-2adcb9bf-9e7b-41a9-898e-54ed877dac35.png)
+- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/-2/*` to `/bitmaps/yaapu/maps/sat_tiles/-2/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/-1/*` to `/bitmaps/yaapu/maps/sat_tiles/-1/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/0/*` to `/bitmaps/yaapu/maps/sat_tiles/0/*`
 
 - power cycle the radio
 
@@ -83,11 +67,4 @@ Just repeat the above steps for a new location, copy the 100x100 sat_tiles direc
 
 **Note** if incorrect tiles have been loaded by mistake (using a non-modified version of GMapCatcher, for example), you will need to delete the `"%UserProfile%/.GMapCatcher/sat_tiles/*"` directory since it caches the normal size tiles and the 100x100 size tiles will not be created
 
-### Configuration
-
-The final steps are:
-- define a zoom toggle channel in the widget config menu.
-- define a screen toggle channel in the widget config menu, low is message history, mid is main screen, high is map view.
-- or assign page 5 to a widget screen the same way as 2 is used for message history, see [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget) for more info.
-
-### Please make sure you have a valid GPS sensor in OpenTX telemetry page, if not please do a sensor discovery.
+### Please make sure you have a valid GPS sensor!
