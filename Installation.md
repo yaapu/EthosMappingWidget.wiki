@@ -4,12 +4,12 @@ The Widget can expose telemetry as LUA Sources, check the docs [here](https://gi
 
 # Installation steps
 
-Copy the contents of the [/ALL/SD](https://github.com/yaapu/EthosMappingWidget/tree/dev/ALL/SD) folder to the root of your radio SD Card.
+Copy the contents of the [/ALL/SD](https://github.com/yaapu/EthosMappingWidget/tree/main/ALL/SD) folder to the root of your radio SD Card.
 
 Next copy the radio specific files to your SD card:
-- For X20 radios copy [/X20/SD folder](https://github.com/yaapu/EthosMappingWidget/tree/dev/X20/SD)
-- For X10 and X12 radios copy [/X10_X12/SD folder](https://github.com/yaapu/EthosMappingWidget/tree/dev/X10_X12/SD)
-- For X18 radios copy [/X12/SD folder](https://github.com/yaapu/EthosMappingWidget/tree/dev/X18/SD)
+- For X20 radios copy [/X20/SD folder](https://github.com/yaapu/EthosMappingWidget/tree/main/X20/SD)
+- For X10 and X12 radios copy [/X10_X12/SD folder](https://github.com/yaapu/EthosMappingWidget/tree/main/X10_X12/SD)
+- For X18 radios copy [/X12/SD folder](https://github.com/yaapu/EthosMappingWidget/tree/main/X18/SD)
 
 Now you need to add a new Full Screen telemetry widget
 
