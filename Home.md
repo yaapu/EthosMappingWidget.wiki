@@ -4,6 +4,9 @@ Offline GPS Mapping Widget for the FRSky Ethos operating system.
 
 ![image](https://user-images.githubusercontent.com/30294218/202525552-b63e6d27-d684-4450-845f-e112e050d81c.png)
 
+![image](https://user-images.githubusercontent.com/30294218/202531857-bc1ac85a-f6e1-487c-a622-0115675b309d.png)
+
+
 It supports Ardupilot, iNAV, Crossfire and whatever FC or firmware that can send GPS info to Ethos
 
 
